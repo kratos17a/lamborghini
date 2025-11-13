@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="web page for lambirghini cars">
+    <meta name="author" content="hamza aouisse">
+    <meta name="keywords" content="lambo , lamborghini , cars , car ,lambo car , veneno , aventador , temerario">
+    <title>Lamborghini</title>
+    <link rel="icon" href="images/LAMBOLOGO2.png">
+    <style>
+    
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: white;
+        font-family: Arial, sans-serif;
+    }
+    
+    .n{
+        
+        width: 100%;
+        background-color: black;
+        display: flex;
+        align-items: center;
+        
+    
+    }
+    a{
+        text-decoration: none;
+        color: black;
+        background-color: white;
+        padding: 8px;
+        font-size: 15px;
+        border-radius: 15px;
+        margin: 10px;
+        position: relative;
+        flex-shrink: 0; /* Prevent shrinking */
+        flex-grow: 0; 
+        
+    }
+    a:hover{
+        cursor: pointer;
+        color: white;
+        background-color: goldenrod;
+        transition: 0.5s;
+        
+    }
+    a:hover::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 6px; /* adjust based on padding */
+    transform: translateX(-50%);
+    width: 80%; /* adjust width for desired underline length */
+    height: 1.5px; /* thickness of the underline */
+    background-color: black; /* color of the underline */ 
+    }
+    .n-img{
+        width: 35px;
+        margin-right: 40px;
+    
+    }
+
+    .container {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+    }
+
+    .i1, .i2{
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 90%;
+    }
+   .i1 {
+        background: url(images/inside.jpg) , black;
+        background-size: cover;
+        filter: brightness(45%);
+        clip-path: polygon(0 0, 68% 0, 46% 100%, 0 100%);
+        z-index: 1;
+        }
+
+    .i2 {
+        background: url(images/aventador.jpg) , gray;
+        background-size: cover;
+        clip-path: polygon(100% 0, 68% 0, 46% 100%, 100% 100%);
+    }
+
+    .overlay {
+        position: absolute;
+        top: 50%;
+        left: 6%;
+        transform: translateY(-65% );
+        color: white;
+        text-align: left;
+        filter: none;
+        z-index: 3;
+        
+    }
+
+    .overlay h1 {
+        font-size: 4rem;
+        margin: 0;
+    }
+
+    .overlay p {
+        font-size: 1.5rem;
+        margin: 10px;
+    }
+
+    .button {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 20px;
+        background: white;
+        color: black;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 5px;
+        transition: background 0.3s, color 0.3s;
+    }
+
+    .button:hover {
+        background: gray;
+        color: white;
+        transform: translateX(10px);
+    }
+    hr{
+        margin: 0;
+        padding: 0;
+        background-color: goldenrod;
+        border: none;
+        height: 2px;
+            
+    }
+    
+    h1 {
+        position: relative;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        font-size: 2em; /* Adjust as needed */
+        color: transparent;
+        -webkit-text-fill-color: transparent; /* Ensures compatibility */
+    }
+
+    h1::before {
+        content: attr(data-text); /* Replicates the text inside the h2 */
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to right, rgb(59, 50, 26), rgb(172, 130, 25), goldenrod, rgb(101, 84, 37));
+        background-size: 200% auto;
+        background-clip: text;
+       -webkit-background-clip: text;
+       -webkit-text-fill-color: transparent;
+       animation: animate-gradient 2s linear infinite ;
+    }
+
+    @keyframes animate-gradient {
+       0% {
+       background-position: 0% center;
+       }
+       100% {
+       background-position: 200% center;
+       }
+    }
+    .overview-d{
+        align-items: center;
+        justify-content: flex-start;
+        display: flex;
+        margin: 0;
+        padding: 0;
+    }
+    .overview-p{
+        margin-top: 0;
+    }
+    .img-t1{
+        width: 900px;
+        clip-path: polygon(0 0, 100% 0, 41% 100%, 0% 100%);
+        left: 0;
+    }
+    .para-o{
+        max-width: 310px;
+        font-family: "Rouge Script", cursive;
+        font-weight: 400;
+        font-style: normal;
+        line-height: 1.4; 
+    }
+    .exterior-d{
+        width: 100%;
+        align-items: center;
+        justify-content: flex-end;
+        display: flex;
+        padding-top: 50px;
+        gap: 50px;
+        
+    }
+    .img-t2{
+        background: url(images/temerario2.jpg),black;
+        background-size: cover;
+        
+        width: 400px;
+        height: 400px;
+        clip-path: polygon(77% 0, 100% 0, 100% 100%, 0% 100%);
+
+    }
+    .para-e{
+        max-width: 700px;
+        font-family: "Rouge Script", cursive;
+        font-weight: 400;
+        font-style: normal;
+    }
+    
+    .exterior-d2{
+        position: relative;
+        width: 100%;
+        padding-top: 35px;
+        
+    }
+    .img-t4{
+        position: absolute;
+        left: 0;
+        background: url(images/temerario-i.jpg) , black;
+        background-size: cover;
+        width: 770px;
+        height: 450px;
+        clip-path: polygon(15% 0, 100% 0, 48% 100%, 0 100%, 0 27%);
+        background-repeat: no-repeat;
+        margin-top: 40px;
+
+
+
+    }
+    .img-t3{
+        position: absolute;
+        right: 0;
+        background: url(images/temerario3e.jpg) , goldenrod;
+        background-size: cover;
+        width: 820px;
+        height: 450px;
+        background-repeat: no-repeat;
+        clip-path: polygon(100% 0, 100% 78%, 82% 100%, 1% 100%, 50% 0);
+        
+    
+
+    }
+    .interior-d{
+    
+        margin-top: 500px;
+        align-items: center;
+        justify-content: flex-start;
+        display: flex;
+        
+
+    }
+    .interior-p{
+        margin-left: 70px;
+        margin-bottom: 130px;
+    }
+    .para-i{
+        max-width: 600px;
+        font-family: "Rouge Script", cursive;
+        font-weight: 400;
+        font-style: normal;
+    }
+    .img-t5{
+        background: url(images/inside2.jpg);
+        background-size: cover;
+        width: 340px;
+        height: 350px;
+        clip-path: polygon(0 0, 100% 0, 20% 100%, 0 100%, 0 34%);
+    }
+    .f{
+        background-color: black;
+        margin-top: 50px;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    .f-p{
+        line-height: 2;
+        color: white;
+        margin-left: 20px;
+    }
+    @media (max-width: 500px) {
+    .exterior-d2 , .i2{
+        display: none;
+    }
+    /* Remove clip-path for all images */
+    .i1, .i2, .img-t1, .img-t2, .img-t3, .img-t4, .img-t5 {
+        clip-path: none; /* Disable polygon clipping */
+        width: 90%;
+    }
+    .i1{
+        width: 100%;
+        background: url(images/phone.jpg) , black;
+        background-size: cover;
+        background-position: center;
+        filter: brightness(65%);
+
+    }
+    .overlay{
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        top: 30%;
+        
+    }
+    .overlay h1{
+        font-size: 50px;
+    }
+    .overlay p{
+        font-size: 20px;
+    
+    }
+    .overview-d ,.exterior-d,.interior-d{
+        display: flex;
+        flex-direction: column; /* Stack elements vertically */
+        justify-content: center; /* Center elements vertically */
+        align-items: center; /* Center elements horizontally */
+        height: 100%;
+    }
+    .overview-p ,.exterior-p,.interior-p{
+        width: 80%;
+    }
+    .interior-d{
+        margin-top: 40px;
+    } 
+    .interior-p{
+        margin-left: 0;
+        margin-bottom: 40px;
+        margin-top: 30px;
+    }
+    .exterior-d{
+        flex-direction: column-reverse;
+    }
+    .f-p{
+        line-height: 1.2;
+    }
+    
+    }
+ 
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="n">
+            <img src="images/LAMBOLOGO2.png" class="n-img">
+            <a href="index.html" class="n-item"> Home</a>
+            <a href="html/m.html" class="n-item"> Models </a>
+            <a href="html/h.html" class="n-item"> History</a>
+        </nav>
+        <hr>
+    </header>
+    
+    <div class="container">
+    <div class="i1">
+        </div>
+       
+      <div class="overlay">
+                <h1 data-text="Lamborghini">Lamborghini</h1>
+                <p>YOU CAN'T HIDE WHO YOU ARE</p>
+                <a href="html/m.html" class="button">Explore more models</a>
+            </div>
+        <div class="i2"></div>
+    </div>
+    <div class="overview-d">
+        <img class="img-t1" src="images/temerario1.jpg" alt="t">
+        <div class="overview-p">
+            <h2>OVERVIEW</h2>
+            <p class="para-o">Lamborghini introduces Temerario, the first super sports car in the history of the Sant’Agata Bolognese-based brand to be equipped with a V8 twin-turbo engine paired with three electric motors, with an overall maximum power of 920 CV. It is the second vehicle in the HPEV (High Performance Electrified Vehicle) range, at the top in terms of driving pleasure thanks to its performance and comfort, unique in its category. It features new design style concepts, while offering unprecedented customization options and connectivity content never seen before.</p>
+        </div>
+
+    </div>
+    <div class="exterior-d">
+        <div class="exterior-p">
+            <h2> EXTERIOR </h2>
+            <p class="para-e">Temerario is a milestone in Lamborghini design, combining an unmistakable character with lines that pay tribute to iconic models of the brand. The exterior is characterized by a new stylistic feature, the signature hexagon-shaped daytime running lights, which recall one of Lamborghini’s traditional geometric shapes with a futuristic context. Also unmistakable is the exposed engine, the heart of the vehicle, framed by a new spoiler that combines function and beauty and plays a fundamental role in aerodynamic efficiency.</p>
+        </div>
+        
+        <div class="img-t2"></div>
+
+    </div>
+    <div class="exterior-d2">
+        <div class="img-t4"></div><div class="img-t3"></div>
+        
+
+    </div>
+    <div class="interior-d">
+        <div class="img-t5"></div>
+        <div class="interior-p">
+            <h2> INTERIOR </h2>
+            <p class="para-i">Temerario offers a fresh interpretation of Lamborghini’s “Feel like a pilot” philosophy. The cabin gives both driver and passenger the feeling of speed and a new onboard experience, while providing comfort never before experienced. Thanks to a longer wheelbase than the Huracán, more headspace in the cabin, and new “comfort seats”, driving a Lamborghini super sports car has never been so comfortable. It is intuitive too, thanks to the new HMI and the unprecedented connected services, such as Telemetry 2.0, Memories Recorder, Dashcam, and Augmented Reality Navigation.</p>
+        </div>
+    </div>
+    <footer>
+        <div class="f">
+            <p class="f-p"> Copyright © 2024 Automobili Lamborghini S.p.A. a company with sole shareholder subject to the management and coordination of AUDI AG.
+
+                All rights reserved. VAT no. IT 00591801204
+                
+                WARNING ABOUT ILLEGAL OFFERS OF ALLEGED SHARES OF AUTOMOBILI LAMBORGHINI S.P.A.
+                
+                Automobili Lamborghini S.p.A. got the notice that several third parties across different countries are allegedly offering shares in Automobili Lamborghini S.p.A. These offers are unlawful and originate neither from Volkswagen Aktiengesellschaft nor from any of its subsidiaries.</p>
+        </div>
+    </footer>
+</body>
+</html>
